@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=27&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&height=65&lines=SRUNGAVRUKSHAM+MOHAN+SRIRAM;ASPIRING+SOFTWARE+DEVELOPER;FULL-STACK+DEVELOPMENT+ENTHUSIAST" alt="Animated Name"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=27&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=950&height=65&lines=HI%2C+I'M+SRUNGAVRUKSHAM+MOHAN+SRIRAM;ASPIRING+SOFTWARE+DEVELOPER;FULL-STACK+DEVELOPMENT+ENTHUSIAST" alt="Animated Introduction"/>
 
 <h3>💻 Aspiring Software Developer | BCA Student</h3>
 
@@ -14,159 +14,100 @@
 
 </div>
 
----
+## 🚀 About Me
 
-## 👨‍💻 ABOUT ME
-
-I'm a BCA student and aspiring software developer passionate about programming, web technologies and building practical applications.
-
-- 💻 Programming with Java and Python.
-- 🌐 Building web interfaces using HTML, CSS and React.
-- 🤖 Exploring AI-powered applications.
-- ☁️ Interested in Cloud Computing.
-- 🚀 Passionate about Full-Stack Development.
-- 🎯 Focused on continuous learning and problem-solving.
-- 🤝 Open to collaboration and new learning opportunities.
+- 💻 Interested in software development and building practical applications.
+- 🌱 Currently exploring Full-Stack Development and Cloud Computing.
+- 👨‍💻 Programming with Java and Python.
+- 🌐 Developing web applications using HTML, CSS, and React.
+- 🤖 Interested in AI-powered applications and innovative solutions.
+- 🎯 Continuously improving my technical and problem-solving skills.
+- 🤝 Open to learning, collaboration, and new opportunities.
 
 ---
 
-## 🛠️ TECH STACK
+## 🛠️ Tech Stack & Tools
 
-\<div align="center">
+### 💻 Programming Languages
 
-### Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-\<img src="[https://skillicons.dev/icons?i=java,python](https://skillicons.dev/icons?i=java,python)" />
+### 🌐 Web Development
 
-\<br/>\<br/>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Web Development
+### ⚙️ Development Tools
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
-
-\<br/>\<br/>
-
-### Development Tools
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-
-\</div>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 📂 Featured Projects
 
-\<div align="center">
+### 🌦️ Weather Dashboard
 
-### 🌦️ WEATHER DASHBOARD
+A web-based weather application designed to display weather information through an interactive interface.
 
-An interactive weather application designed to present weather information through a clean and responsive interface.
+- Weather information and search functionality.
+- Clean and responsive user interface.
+- Interactive weather dashboard.
 
-**Highlights**
+**Technologies:** React, HTML, CSS
 
-- Weather search functionality.
-- Interactive dashboard.
-- Responsive user interface.
-- Weather API integration.
+🔗 [View Project](https://github.com/Sriram5535)
 
-**Technologies:** React · HTML · CSS
-
-\<a href="[https://github.com/Sriram5535?tab=repositories](https://github.com/Sriram5535?tab=repositories)">
-\<img src="[https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge\&logo=github\&logoColor=black)"/>
-\</a>
-
-\<br/>\<br/>
-
-### 🤖 AI CHATBOT
+### 🤖 AI Chatbot
 
 An AI-powered chatbot project focused on interactive conversations and intelligent responses.
-
-**Highlights**
 
 - User-friendly chat interface.
 - AI integration.
 - Interactive messaging experience.
 
-**Technologies:** React · Node.js · AI Integration
+**Technologies:** React, Node.js, AI Integration
 
-\<a href="[https://github.com/Sriram5535?tab=repositories](https://github.com/Sriram5535?tab=repositories)">
-\<img src="[https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge\&logo=github\&logoColor=black)"/>
-\</a>
-
-\</div>
+🔗 [View Project](https://github.com/Sriram5535)
 
 ---
 
-## 🌱 CURRENTLY EXPLORING
+## 🌱 Currently Exploring
 
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/FULL--STACK%20DEVELOPMENT-Learning-00D9FF?style=for-the-badge](https://img.shields.io/badge/FULL--STACK%20DEVELOPMENT-Learning-00D9FF?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/CLOUD%20COMPUTING-Exploring-4169E1?style=for-the-badge](https://img.shields.io/badge/CLOUD%20COMPUTING-Exploring-4169E1?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/AI%20INTEGRATION-Exploring-8A2BE2?style=for-the-badge](https://img.shields.io/badge/AI%20INTEGRATION-Exploring-8A2BE2?style=for-the-badge)"/>
-
-\</div>
-
----
-
-## 📊 GITHUB STATISTICS
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sriram5535&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF](https://github-readme-stats.vercel.app/api?username=Sriram5535\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&bg_color=0D1117\&title_color=00D9FF\&icon_color=00D9FF)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sriram5535&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF](https://github-readme-stats.vercel.app/api/top-langs/?username=Sriram5535\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF)"/>
-
-\<br/>\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Sriram5535&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF](https://streak-stats.demolab.com?user=Sriram5535\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9FF\&fire=00D9FF\&currStreakLabel=00D9FF)"/>
-
-\</div>
+- Advanced React Development
+- Full-Stack Development
+- Backend Development
+- Cloud Computing
+- AI Integration
+- Database Management
 
 ---
 
-## 🏆 GITHUB TROPHIES
+## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sriram5535&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Sriram5535&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Sriram5535\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=10\&row=1\&column=6)"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sriram5535&layout=compact&theme=tokyonight&hide_border=true)
 
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=Sriram5535&theme=tokyonight&hide_border=true)
 
----
-
-## 🤝 CONNECT WITH ME
-
-\<div align="center">
-
-\<a href="[https://github.com/Sriram5535](https://github.com/Sriram5535)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-
-\<a href="mailto\:mohansriram55\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
-
-📧 [**mohansriram55@gmail.com**](mailto\:mohansriram55@gmail.com)
-
-\</div>
+![Profile Views](https://komarev.com/ghpvc/?username=Sriram5535&color=blueviolet&style=for-the-badge)
 
 ---
 
-\<div align="center">
+## 🤝 Connect With Me
 
-### 💡 MY DEVELOPER PHILOSOPHY
+📧 **Email:** [mohansriram55@gmail.com](mailto:mohansriram55@gmail.com)
 
-*"Dream. Code. Create. Innovate."*
+🐙 **GitHub:** [@Sriram5535](https://github.com/Sriram5535)
 
-**Thanks for visiting my GitHub profile!**
+---
 
-⭐ Keep Learning | Keep Building | Keep Growing
+### 💡 Developer Quote
 
-\<br/>
+"Great things are built one line of code at a time."
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:00D4FF,100:090979&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020024,50:00D4FF,100:090979\&height=120\&section=footer)" width="100%"/>
-
-\</div>
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
