@@ -1,24 +1,18 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:020024&height=190&section=header&text=&fontSize=0](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:00D4FF,100:020024\&height=190\&section=header\&text=\&fontSize=0)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:020024&height=190&section=header" width="100%"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=27&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&height=65&lines=SRUNGAVRUKSHAM+MOHAN+SRIRAM;ASPIRING+SOFTWARE+DEVELOPER;FULL-STACK+DEVELOPMENT+ENTHUSIAST](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=800\&size=27\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=850\&height=65\&lines=SRUNGAVRUKSHAM+MOHAN+SRIRAM;ASPIRING+SOFTWARE+DEVELOPER;FULL-STACK+DEVELOPMENT+ENTHUSIAST)" alt="Animated Name"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=27&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&height=65&lines=SRUNGAVRUKSHAM+MOHAN+SRIRAM;ASPIRING+SOFTWARE+DEVELOPER;FULL-STACK+DEVELOPMENT+ENTHUSIAST" alt="Animated Name"/>
 
-### 💻 Aspiring Software Developer | BCA Student
+<h3>💻 Aspiring Software Developer | BCA Student</h3>
 
-\<p> Building ideas into applications through code, creativity and continuous learning. \</p>
+<p>Building ideas into applications through code, creativity and continuous learning.</p>
 
-\<img src="[https://komarev.com/ghpvc/?username=Sriram5535&label=PROFILE%20VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=Sriram5535\&label=PROFILE%20VIEWS\&color=00D9FF\&style=for-the-badge)" />
+<img src="https://komarev.com/ghpvc/?username=Sriram5535&label=PROFILE%20VIEWS&color=00D9FF&style=for-the-badge"/>
 
-\<br/>\<br/>
-
-\<a href="[https://github.com/Sriram5535](https://github.com/Sriram5535)">
-\<img src="[https://img.shields.io/badge/GitHub-Sriram5535-00D9FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Sriram5535-00D9FF?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\</div>
+</div>
 
 ---
 
